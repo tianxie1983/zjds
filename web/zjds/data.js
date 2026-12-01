@@ -2161,7 +2161,7 @@ window.PC = (function () {
     "id": "psu-1200",
     "name": "全汉 1200W 白金",
     "brand": "FSP",
-    "price": 599,
+    "price": 659,
     "power": 0,
     "watt": 1200,
     "specs": [
@@ -2180,7 +2180,7 @@ window.PC = (function () {
     ],
     "priceSource": "zol",
     "url": "https://detail.zol.com.cn/power/index2175397.shtml",
-    "priceZol": 599
+    "priceZol": 659
   },
   {
     "category": "chassis",
@@ -2475,7 +2475,7 @@ window.PC = (function () {
   }
 ];
   const meta = {
-  "updatedAt": "2026-11-30T00:24:20.285Z",
+  "updatedAt": "2026-12-01T08:37:57.118Z",
   "source": "中关村在线(ZOL)+太平洋科技(PConline)公开参考价",
   "autoCount": 80,
   "dualCount": 0,

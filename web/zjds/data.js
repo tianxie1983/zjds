@@ -2003,7 +2003,7 @@ window.PC = (function () {
     "id": "psu-850",
     "name": "振华 LEADEX 850W 金牌",
     "brand": "SuperFlower",
-    "price": 998,
+    "price": 999,
     "power": 0,
     "watt": 850,
     "hot": true,
@@ -2023,7 +2023,7 @@ window.PC = (function () {
     ],
     "priceSource": "zol",
     "url": "https://detail.zol.com.cn/power/index1379628.shtml",
-    "priceZol": 998
+    "priceZol": 999
   },
   {
     "category": "psu",
@@ -2475,7 +2475,7 @@ window.PC = (function () {
   }
 ];
   const meta = {
-  "updatedAt": "2026-12-02T15:14:31.244Z",
+  "updatedAt": "2026-12-03T19:37:33.130Z",
   "source": "中关村在线(ZOL)+太平洋科技(PConline)公开参考价",
   "autoCount": 80,
   "dualCount": 0,

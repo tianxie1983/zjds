@@ -1951,7 +1951,7 @@ window.PC = (function () {
     "id": "psu-650",
     "name": "长城 650W 金牌",
     "brand": "GreatWall",
-    "price": 475,
+    "price": 498,
     "power": 0,
     "watt": 650,
     "specs": [
@@ -1970,7 +1970,7 @@ window.PC = (function () {
     ],
     "priceSource": "zol",
     "url": "https://detail.zol.com.cn/power/index1289953.shtml",
-    "priceZol": 475
+    "priceZol": 498
   },
   {
     "category": "psu",
@@ -2475,7 +2475,7 @@ window.PC = (function () {
   }
 ];
   const meta = {
-  "updatedAt": "2026-12-13T07:45:51.914Z",
+  "updatedAt": "2026-12-14T08:02:45.139Z",
   "source": "中关村在线(ZOL)+太平洋科技(PConline)公开参考价",
   "autoCount": 80,
   "dualCount": 0,

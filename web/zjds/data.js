@@ -2261,7 +2261,7 @@ window.PC = (function () {
     "id": "chassis-o11",
     "name": "联力 包豪斯 O11",
     "brand": "LianLi",
-    "price": 1049,
+    "price": 988,
     "power": 5,
     "specs": [
       {
@@ -2279,7 +2279,7 @@ window.PC = (function () {
     ],
     "priceSource": "zol",
     "url": "https://detail.zol.com.cn/case/index1466488.shtml",
-    "priceZol": 1049
+    "priceZol": 988
   },
   {
     "category": "chassis",
@@ -2475,7 +2475,7 @@ window.PC = (function () {
   }
 ];
   const meta = {
-  "updatedAt": "2026-12-17T22:14:47.150Z",
+  "updatedAt": "2026-12-18T22:05:56.913Z",
   "source": "中关村在线(ZOL)+太平洋科技(PConline)公开参考价",
   "autoCount": 80,
   "dualCount": 0,

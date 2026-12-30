@@ -2475,7 +2475,7 @@ window.PC = (function () {
   }
 ];
   const meta = {
-  "updatedAt": "2026-12-29T23:45:47.871Z",
+  "updatedAt": "2026-12-30T23:55:01.972Z",
   "source": "中关村在线(ZOL)+太平洋科技(PConline)公开参考价",
   "autoCount": 80,
   "dualCount": 0,

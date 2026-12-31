@@ -1951,7 +1951,7 @@ window.PC = (function () {
     "id": "psu-650",
     "name": "长城 650W 金牌",
     "brand": "GreatWall",
-    "price": 536,
+    "price": 520,
     "power": 0,
     "watt": 650,
     "specs": [
@@ -1970,7 +1970,7 @@ window.PC = (function () {
     ],
     "priceSource": "zol",
     "url": "https://detail.zol.com.cn/power/index1289953.shtml",
-    "priceZol": 536
+    "priceZol": 520
   },
   {
     "category": "psu",
@@ -2003,7 +2003,7 @@ window.PC = (function () {
     "id": "psu-850",
     "name": "振华 LEADEX 850W 金牌",
     "brand": "SuperFlower",
-    "price": 999,
+    "price": 998,
     "power": 0,
     "watt": 850,
     "hot": true,
@@ -2023,7 +2023,7 @@ window.PC = (function () {
     ],
     "priceSource": "zol",
     "url": "https://detail.zol.com.cn/power/index1379628.shtml",
-    "priceZol": 999
+    "priceZol": 998
   },
   {
     "category": "psu",
@@ -2475,7 +2475,7 @@ window.PC = (function () {
   }
 ];
   const meta = {
-  "updatedAt": "2026-12-30T23:55:01.972Z",
+  "updatedAt": "2026-12-31T23:43:55.855Z",
   "source": "中关村在线(ZOL)+太平洋科技(PConline)公开参考价",
   "autoCount": 80,
   "dualCount": 0,
